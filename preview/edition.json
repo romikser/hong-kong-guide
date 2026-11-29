@@ -1,7 +1,7 @@
 {
   "edition": "day-chapters-preview-2026-11-29",
   "research_release": "2026-11-07",
-  "venues": 214,
+  "venues": 213,
   "editorial_themes": 5,
   "editorial_outings": 5,
   "editorial_lead_ids": [
@@ -31,18 +31,18 @@
     "vinyl": 7,
     "clothes": 30,
     "local-goods": 15,
-    "bars-music": 10
+    "bars-music": 9
   },
-  "category_memberships": 240,
-  "photographed_venues": 92,
+  "category_memberships": 239,
+  "photographed_venues": 91,
   "venue_or_landscape_images": 73,
-  "product_images": 19,
+  "product_images": 18,
   "text_only_venues": 122,
   "photographed_core_areas": 13,
   "verification_gap_venues": 126,
   "events": 6,
   "event_window": "18–25 December 2026",
-  "source_records_released": 222,
+  "source_records_released": 221,
   "csv_scopes": 67,
   "csv_files": 202,
   "apple_resolved": 46,
