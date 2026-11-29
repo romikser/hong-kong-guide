@@ -1,0 +1,52 @@
+{
+  "edition": "day-chapters-preview-2026-11-29",
+  "research_release": "2026-11-07",
+  "venues": 214,
+  "editorial_themes": 5,
+  "editorial_outings": 5,
+  "editorial_lead_ids": [
+    "star-ferry-crossing",
+    "blue-house-community",
+    "tai-kwun",
+    "mei-ho-house",
+    "mplus"
+  ],
+  "areas": 52,
+  "core_neighbourhoods": 18,
+  "sourced_area_histories": 20,
+  "geographic_aggregate_pages": 3,
+  "area_labels": {
+    "precincts": 3,
+    "extensions": 17,
+    "excursions": 14
+  },
+  "types": {
+    "experiences": 25,
+    "art": 16,
+    "restaurants": 45,
+    "street-food": 23,
+    "breakfast": 22,
+    "coffee-matcha": 41,
+    "bakery": 6,
+    "vinyl": 7,
+    "clothes": 30,
+    "local-goods": 15,
+    "bars-music": 10
+  },
+  "category_memberships": 240,
+  "photographed_venues": 92,
+  "venue_or_landscape_images": 73,
+  "product_images": 19,
+  "text_only_venues": 122,
+  "photographed_core_areas": 13,
+  "verification_gap_venues": 126,
+  "events": 6,
+  "event_window": "18–25 December 2026",
+  "source_records_released": 222,
+  "csv_scopes": 67,
+  "csv_files": 202,
+  "apple_resolved": 46,
+  "apple_guide_places": 46,
+  "google_resolved": 0,
+  "privacy": "No personal names, accommodation, flights, reservations or private trip identifiers published."
+}
