@@ -1,15 +1,17 @@
 {
-  "edition": "day-chapters-preview-2026-11-29",
+  "edition": "shopping-day-chapters-preview-2026-11-29",
   "research_release": "2026-11-07",
   "venues": 213,
-  "editorial_themes": 5,
-  "editorial_outings": 5,
+  "editorial_themes": 7,
+  "editorial_outings": 7,
   "editorial_lead_ids": [
     "star-ferry-crossing",
     "blue-house-community",
     "tai-kwun",
     "mei-ho-house",
-    "mplus"
+    "mplus",
+    "rick",
+    "sausalito-sham-shui-po"
   ],
   "areas": 52,
   "core_neighbourhoods": 18,
