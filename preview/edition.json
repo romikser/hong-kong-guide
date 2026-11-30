@@ -36,10 +36,10 @@
     "bars-music": 9
   },
   "category_memberships": 239,
-  "photographed_venues": 112,
-  "venue_or_landscape_images": 92,
-  "product_images": 20,
-  "text_only_venues": 101,
+  "photographed_venues": 120,
+  "venue_or_landscape_images": 99,
+  "product_images": 21,
+  "text_only_venues": 93,
   "photographed_core_areas": 13,
   "verification_gap_venues": 126,
   "events": 6,
@@ -47,8 +47,8 @@
   "source_records_released": 221,
   "csv_scopes": 67,
   "csv_files": 202,
-  "apple_resolved": 50,
-  "apple_guide_places": 50,
+  "apple_resolved": 55,
+  "apple_guide_places": 55,
   "google_resolved": 0,
   "privacy": "No personal names, accommodation, flights, reservations or private trip identifiers published."
 }
