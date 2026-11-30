@@ -47,8 +47,10 @@
   "source_records_released": 221,
   "csv_scopes": 67,
   "csv_files": 202,
-  "apple_resolved": 108,
-  "apple_guide_places": 108,
+  "apple_resolved": 116,
+  "apple_exact": 108,
+  "apple_proxy": 8,
+  "apple_guide_places": 116,
   "google_resolved": 0,
   "privacy": "No personal names, accommodation, flights, reservations or private trip identifiers published."
 }
