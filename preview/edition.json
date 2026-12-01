@@ -42,7 +42,7 @@
   "text_only_venues": 82,
   "photographed_core_areas": 13,
   "verification_gap_venues": 126,
-  "events": 6,
+  "events": 26,
   "event_window": "18–25 December 2026",
   "source_records_released": 221,
   "csv_scopes": 67,
@@ -53,5 +53,14 @@
   "apple_raw": 93,
   "apple_guide_places": 213,
   "google_resolved": 0,
-  "privacy": "No personal names, accommodation, flights, reservations or private trip identifiers published."
+  "privacy": "No personal names, accommodation, flights, reservations or private trip identifiers published.",
+  "other_programmes": 4,
+  "exhibitions": {
+    "reviewed": "2026-12-01",
+    "dated": 22,
+    "ongoing": 6,
+    "venues": 18,
+    "watchlist": 7,
+    "directory_venues": 15
+  }
 }
