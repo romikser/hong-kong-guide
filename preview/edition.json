@@ -62,5 +62,12 @@
     "venues": 18,
     "watchlist": 7,
     "directory_venues": 15
+  },
+  "reel_addendum": {
+    "updated": "2026-12-11",
+    "new_outdoor_pins": 3,
+    "existing_restaurant_linked": "sister-wah",
+    "main_guides_unchanged": true,
+    "page": "from-your-reels.html"
   }
 }
