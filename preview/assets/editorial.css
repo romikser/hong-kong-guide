@@ -57,3 +57,17 @@ body.editorial{background:var(--ed-paper);color:var(--ed-ink);font:16px/1.6 syst
  .editorial-full .theme-plan{padding-inline:0}
  .editorial-full .theme-section{min-width:0}
 }
+/* Put the first photograph in the opening view, on narrow screens in particular. */
+.editorial-home .edition-head{padding-block:clamp(23px,3vw,49px) clamp(18px,2.1vw,30px)}
+.editorial-home .edition-head h1{font-size:clamp(61px,11vw,155px)}
+.editorial-home .route-deck{margin:15px 0 0}
+.editorial-home .route-actions{margin-top:7px}
+@media(max-width:600px){
+ .editorial-home>nav{padding:9px 16px;gap:3px 12px}
+ .editorial-home>nav a{padding:4px 0;min-height:0}
+ .editorial-home>nav .brand{margin-bottom:3px}
+ .editorial-home>nav .theme-picker{padding:3px 0}
+ .editorial-home .edition-head h1{font-size:clamp(49px,13vw,73px);letter-spacing:-.06em;line-height:.96}
+ .editorial-home .edition-deck{font-size:clamp(20px,5.5vw,25px)}
+ .editorial-home .editorial-routes{padding-top:16px}
+}
